@@ -51,6 +51,8 @@ app.get("/", (req, res) => {
   res.send("Water Quality Backend is Running 🌊");
 });
 
+console.log("MONGO_URI =>", process.env.MONGO_URI);
+
 mongoose
   .connect(process.env.MONGO_URI)
   .then(() => {
